@@ -1,0 +1,111 @@
+
+*{
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body{
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(135deg, #f6a944, #ebbf2e);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Card */
+.login-card{
+  background: #fff;
+  width: 420px;
+  padding: 40px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.title{
+  display: flex;
+  align-items: center;
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.title::before{
+  content: "";
+  width: 5px;
+  height: 28px;
+  background: #ffb300;
+  margin-right: 12px;
+  border-radius: 5px;
+}
+
+/* Subtitle */
+.subtitle{
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.subtitle h3{
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.subtitle p{
+  margin-top: 6px;
+  font-size: 14px;
+  color: #777;
+}
+
+/* Form */
+label{
+  font-size: 14px;
+  font-weight: 500;
+  color: #555;
+}
+
+input{
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  margin-bottom: 20px;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  font-size: 14px;
+}
+
+input::placeholder{
+  color: #bbb;
+}
+
+/* Button */
+button{
+  width: 100%;
+  background: #ffb300;
+  color: #fff;
+  border: none;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover{
+  background: #ffa000;
+}
+
+/* Footer */
+.footer{
+  text-align: center;
+  margin-top: 22px;
+  font-size: 14px;
+  color: #777;
+}
+
+.footer a{
+  color: #ffb300;
+  text-decoration: none;
+  font-weight: 500;
+}

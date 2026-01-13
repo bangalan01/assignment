@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+}
+
+.layout {
+  display: flex;
+  height: 100vh;
+}
+
+.Main-container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 260px;
+    min-height: 100vh;
+    background-color: #f5ede3;
+    padding: 20px;
+}
+
+.profile img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+}
+
+.profile h6 {
+    margin-top: 10px;
+    margin-bottom: 0;
+}
+
+.profile small {
+    color: orange;
+}
+
+.menu a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    margin-bottom: 8px;
+    text-decoration: none;
+    color: #000;
+    border-radius: 8px;
+}
+
+.menu a.active {
+    background-color: orange;
+    color: #141111;
+}
+
+.menu a:hover {
+    background-color: #ffd28a;
+}
+
+.main-content {
+    padding: 30px;
+}
+.table{
+    width: 100%;
+  
+}
+
+.table th {
+    color: #666060;
+    font-weight: 500;
+}
+
+.table td {
+    background-color: #f4eed9;
+    border-radius: 5px;
+    vertical-align: middle;
+}
+
+.edit {
+    color: #1f1e1c;
+    cursor: pointer;
+    margin-right: 15px;
+}
+
+.delete {
+    color: #2447bc;
+    cursor: pointer;
+}
